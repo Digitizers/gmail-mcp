@@ -538,6 +538,10 @@ tests/         store / gmail / server, Gmail client mocked
 
 ---
 
+## Built by Digitizer
+
+This project is built and maintained by [Digitizer](https://www.digitizer.studio).
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
